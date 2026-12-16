@@ -3,6 +3,6 @@ compatibility_date = "2026-11-20"
 pages_build_output_dir = "."
 
 [[kv_namespaces]]
-binding = "LTX_KV"
-id = "be8bb2fc79268c982c936ccd45acf9ec"
+binding = "ltx"
+id = "7909cfda8f29444ca2f998ae73f5af72"
 preview_id = "be8bb2fc79268c982c936ccd45acf9ec"
